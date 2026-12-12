@@ -1,4 +1,4 @@
-# OpsForge — Autonomous AI Product & Engineering Agent
+AI— Autonomous AI Product & Engineering Agent
 
 OpsForge is a full-stack AI-native platform that takes ambiguous operational and product requests in natural language, gathers missing context dynamically, investigates live application logs, database records, and source code, and follows issues through to resolution or structured PRD approval.
 
